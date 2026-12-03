@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#21170f">
-  <meta name="description" content="Kawruh Sejati membahas kawruh urip sejati, kawruh kasunyatan, filsafat Uttamopadesa, dan penerapannya dalam kehidupan manusia.">
-  <title>Kawruh Sejati | Pemahaman Kawruh Sejati dan Laku Kehidupan</title>
+  <meta name="description" content="Kawruh Sejati merupakan ruang pengembangan pemahaman mengenai kenyataan kehidupan, kawruh sejati, dan penerapannya dalam laku manusia.">
+
+  <title>KAWRUH SEJATI | Pemahaman dan Laku Kehidupan</title>
 
   <style>
     :root {
@@ -14,8 +15,8 @@
       --emas-terang: #e0c48c;
       --teks: #eee4d2;
       --teks-redup: #c5b69d;
-      --garis: rgba(199, 166, 106, 0.35);
-      --panel: rgba(25, 18, 12, 0.91);
+      --garis: rgba(199,166,106,.35);
+      --panel: rgba(25,18,12,.91);
     }
 
     * {
@@ -30,20 +31,20 @@
       margin: 0;
       color: var(--teks);
       font-family: Georgia, "Times New Roman", serif;
-      line-height: 1.75;
+      line-height: 1.8;
       background-color: var(--kayu-gelap);
       background-image:
         repeating-linear-gradient(
           91deg,
           transparent 0,
-          rgba(0, 0, 0, 0.14) 3px,
+          rgba(0,0,0,.14) 3px,
           transparent 8px,
-          rgba(190, 132, 73, 0.07) 14px,
+          rgba(190,132,73,.07) 14px,
           transparent 25px
         ),
         repeating-linear-gradient(
           0deg,
-          rgba(0, 0, 0, 0.1) 0,
+          rgba(0,0,0,.1) 0,
           transparent 2px,
           transparent 8px
         ),
@@ -71,249 +72,189 @@
       margin: 0 auto;
     }
 
+    /* HEADER */
+
     .kepala {
-      padding: 38px 16px 28px;
+      padding: 42px 16px 32px;
       text-align: center;
-      background: rgba(15, 10, 7, 0.65);
+      background: rgba(15,10,7,.72);
       border-bottom: 1px solid var(--garis);
     }
 
     .kepala h1 {
       margin: 0;
       color: var(--emas-terang);
-      font-size: clamp(2rem, 6vw, 3.2rem);
-      letter-spacing: 0.13em;
+      font-size: clamp(2rem,6vw,3.2rem);
+      letter-spacing: .13em;
       line-height: 1.3;
       text-shadow: 0 2px 12px #000;
     }
 
     .kepala p {
-      margin: 9px 0 0;
+      margin: 10px 0 0;
       color: var(--teks-redup);
       font-size: 1rem;
-      letter-spacing: 0.06em;
+      letter-spacing: .08em;
     }
+
+    /* KONTEN UTAMA */
 
     main {
       min-height: 65vh;
-      padding-top: 30px;
-      padding-bottom: 48px;
-    }
-
-    .halaman {
-      display: none;
-    }
-
-    .halaman:target,
-    .halaman.aktif {
-      display: block;
-    }
-
-    body:has(.halaman:target) .halaman.aktif:not(:target) {
-      display: none;
+      padding-top: 35px;
+      padding-bottom: 55px;
     }
 
     .judul-halaman {
-      margin: 0 0 22px;
-      padding-bottom: 12px;
+      margin: 0 0 25px;
+      padding-bottom: 13px;
       color: var(--emas-terang);
-      font-size: clamp(1.45rem, 4vw, 2rem);
+      font-size: clamp(1.5rem,4vw,2rem);
       border-bottom: 1px solid var(--garis);
     }
 
-    .pengantar {
-      margin-bottom: 32px;
-      padding: 24px;
+    .identitas {
+      padding: 28px;
       border: 1px solid var(--garis);
       border-radius: 5px;
       background: var(--panel);
+      box-shadow: 0 5px 20px rgba(0,0,0,.2);
     }
 
-    .pengantar h2 {
-      margin-top: 0;
+    .identitas h2 {
+      margin: 0 0 17px;
       color: var(--emas-terang);
-      font-size: 1.45rem;
+      font-size: 1.5rem;
+      line-height: 1.5;
     }
 
-    .pengantar p {
+    .identitas h3 {
+      margin: 30px 0 12px;
+      padding-bottom: 8px;
+      color: var(--emas-terang);
+      font-size: 1.2rem;
+      border-bottom: 1px solid rgba(199,166,106,.2);
+    }
+
+    .identitas p {
+      margin: 0 0 17px;
+      color: var(--teks);
+      text-align: justify;
+    }
+
+    .identitas p:last-child {
       margin-bottom: 0;
     }
 
-    .daftar-artikel {
-      display: grid;
-      gap: 20px;
+    .kutipan {
+      margin: 27px 0;
+      padding: 20px 23px;
+      border-left: 3px solid var(--emas);
+      background: rgba(199,166,106,.08);
+      color: var(--emas-terang);
+      font-size: 1.08rem;
+      font-style: italic;
+      line-height: 1.8;
     }
 
-    .kartu-artikel {
-      display: grid;
-      grid-template-columns: 210px minmax(0, 1fr);
-      gap: 22px;
-      padding: 18px;
+    .kutipan p {
+      margin: 0;
+      color: var(--emas-terang);
+    }
+
+    .prinsip {
+      margin: 25px 0;
+      padding: 20px 23px;
+      border: 1px solid var(--garis);
+      border-radius: 4px;
+      background: rgba(0,0,0,.16);
+    }
+
+    .prinsip ul {
+      margin: 10px 0 0;
+      padding-left: 23px;
+    }
+
+    .prinsip li {
+      padding: 5px 0;
+      color: var(--teks);
+    }
+
+    /* TAUTAN ARTIKEL */
+
+    .menu-artikel {
+      margin-top: 30px;
+      padding: 25px;
+      text-align: center;
       border: 1px solid var(--garis);
       border-radius: 5px;
       background: var(--panel);
-      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
     }
 
-    .tautan-gambar {
-      display: block;
-    }
-
-    .gambar-artikel {
-      display: block;
-      width: 100%;
-      height: 155px;
-      object-fit: cover;
-      border: 1px solid var(--garis);
-      border-radius: 3px;
-      background: #241910;
-    }
-
-    .isi-kartu h3 {
+    .menu-artikel h3 {
       margin: 0 0 10px;
+      color: var(--emas-terang);
       font-size: 1.3rem;
-      line-height: 1.4;
     }
 
-    .isi-kartu p {
-      margin: 0 0 14px;
+    .menu-artikel p {
+      margin: 0 0 17px;
       color: var(--teks-redup);
     }
 
-    .tautan-baca {
+    .tautan-artikel {
       display: inline-block;
-      padding: 5px 13px;
+      padding: 9px 20px;
+      color: var(--emas-terang);
       border: 1px solid var(--emas);
-      border-radius: 3px;
-      font-size: 0.93rem;
+      border-radius: 4px;
+      transition: .2s;
     }
 
-    .tautan-baca:hover {
+    .tautan-artikel:hover {
       color: var(--kayu-gelap);
       background: var(--emas-terang);
     }
 
-    .kosong {
-      padding: 20px;
-      color: var(--teks-redup);
-      text-align: center;
-      border: 1px dashed var(--garis);
-    }
-
-    .pagination {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
-    }
-
-    .pagination button {
-      padding: 8px 16px;
-      color: var(--emas-terang);
-      font: inherit;
-      border: 1px solid var(--garis);
-      border-radius: 3px;
-      background: rgba(0, 0, 0, 0.2);
-      cursor: pointer;
-    }
-
-    .pagination button:hover:not(:disabled) {
-      background: rgba(199, 166, 106, 0.15);
-    }
-
-    .pagination button:disabled {
-      opacity: 0.35;
-      cursor: not-allowed;
-    }
-
-    .info-halaman {
-      color: var(--teks-redup);
-      font-size: 0.9rem;
-    }
-
-    .daftar-judul {
-      margin: 0;
-      padding-left: 28px;
-    }
-
-    .daftar-judul li {
-      padding: 10px 0;
-      border-bottom: 1px solid rgba(199, 166, 106, 0.17);
-    }
-
-    .dokumentasi-item {
-      margin-bottom: 15px;
-      padding: 18px 20px;
-      border: 1px solid var(--garis);
-      border-radius: 4px;
-      background: var(--panel);
-    }
-
-    .dokumentasi-item h3 {
-      margin: 0 0 8px;
-      font-size: 1.15rem;
-    }
-
-    .dokumentasi-item p {
-      margin: 0 0 10px;
-      color: var(--teks-redup);
-    }
-
-    .identitas {
-      padding: 24px;
-      border: 1px solid var(--garis);
-      border-radius: 5px;
-      background: var(--panel);
-    }
-
-    .identitas h3 {
-      color: var(--emas-terang);
-    }
-
-    .tautan-blog {
-      display: inline-block;
-      margin-top: 22px;
-      padding: 9px 16px;
-      border: 1px solid var(--emas);
-      border-radius: 3px;
-    }
+    /* FOOTER */
 
     #footer-container {
       margin-top: 10px;
     }
 
-    @media (max-width: 620px) {
+    /* RESPONSIF */
+
+    @media(max-width:620px) {
       .wadah {
-        width: min(100% - 22px, 1000px);
+        width: min(100% - 22px,1000px);
       }
 
       .kepala {
-        padding: 30px 12px 22px;
+        padding: 30px 12px 23px;
       }
 
       main {
-        padding-top: 20px;
+        padding-top: 22px;
       }
 
-      .pengantar,
       .identitas {
-        padding: 18px;
+        padding: 19px;
       }
 
-      .kartu-artikel {
-        grid-template-columns: 1fr;
-        gap: 14px;
-        padding: 14px;
+      .identitas h2 {
+        font-size: 1.3rem;
       }
 
-      .gambar-artikel {
-        height: 200px;
+      .kutipan {
+        padding: 16px;
+      }
+
+      .menu-artikel {
+        padding: 20px 15px;
       }
     }
 
-    @media (prefers-reduced-motion: reduce) {
+    @media(prefers-reduced-motion:reduce) {
       *,
       *::before,
       *::after {
@@ -324,6 +265,9 @@
 </head>
 
 <body>
+
+  <!-- HEADER -->
+
   <header class="kepala">
     <div class="wadah">
       <h1>KAWRUH SEJATI</h1>
@@ -331,268 +275,203 @@
     </div>
   </header>
 
-  <!-- Menu dan tombol berbagi dimuat oleh navigasi.js -->
+  <!-- NAVIGASI -->
+
   <div id="navigasi-container"></div>
 
+  <!-- BERANDA -->
+
   <main class="wadah">
-    <section id="beranda" class="halaman aktif">
-      
-      <h2 class="judul-halaman">Artikel Kawruh Sejati</h2>
 
-      <div id="artikel-beranda" class="daftar-artikel">
-        <p class="kosong">Memuat artikel...</p>
-      </div>
+    <h2 class="judul-halaman">Beranda</h2>
 
-      <div id="pagination" class="pagination" hidden>
-        <button id="tombol-sebelumnya" type="button">‹ Sebelumnya</button>
-        <span id="info-halaman" class="info-halaman"></span>
-        <button id="tombol-berikutnya" type="button">Berikutnya ›</button>
-      </div>
-    </section>
+    <article class="identitas">
 
-    <section id="identitas" class="halaman">
-      <h2 class="judul-halaman">Identitas Kawruh Sejati</h2>
+      <h2>Kawruh Sejati</h2>
 
-      <div class="identitas">
-        <h3>Kawruh Sejati</h3>
+      <p>
+        Kawruh Sejati merupakan ruang pengembangan pemahaman
+        mengenai kehidupan dan penerapannya dalam laku nyata.
+        Pemahaman tidak berhenti sebagai pengetahuan, melainkan
+        menjadi dasar untuk menata cipta, menjernihkan rasa,
+        dan meluruskan karsa.
+      </p>
+
+      <p>
+        Kawruh Sejati merupakan pemahaman yang mengarahkan
+        manusia untuk mengenali kenyataan secara jernih,
+        memahami kehidupan dengan benar, serta mewujudkan
+        pemahaman tersebut dalam kehidupan nyata.
+      </p>
+
+      <p>
+        Kawruh Sejati tidak berhenti pada banyaknya pengetahuan
+        yang dimiliki seseorang, tetapi berkaitan dengan
+        bagaimana pengetahuan tersebut membentuk cara manusia
+        memahami, merasakan, menentukan kehendak, dan menjalani
+        kehidupan.
+      </p>
+
+      <h3>Landasan Pemahaman</h3>
+
+      <p>
+        Dalam kerangka pemahaman Kawruh Sejati, kawruh tidak
+        dipandang sekadar sebagai kumpulan informasi atau
+        gagasan yang tersimpan dalam pikiran. Kawruh harus
+        mempunyai dasar, dapat dipahami dengan kejernihan,
+        diuji dalam kehidupan, dan memberikan perubahan nyata
+        pada perilaku manusia.
+      </p>
+
+      <p>
+        Pengetahuan yang benar seharusnya membantu manusia
+        memahami kenyataan sebagaimana adanya, bukan sekadar
+        membenarkan apa yang ingin dipercayai. Oleh karena itu,
+        pemahaman perlu dibangun melalui pengamatan, pemikiran
+        yang jernih, pertimbangan yang matang, serta kesediaan
+        untuk menguji setiap pengetahuan dalam pengalaman
+        kehidupan.
+      </p>
+
+      <div class="kutipan">
         <p>
-          Kawruh Sejati merupakan ruang pengembangan pemahaman mengenai
-          kehidupan dan penerapannya dalam laku nyata. Pemahaman tidak
-          berhenti sebagai pengetahuan, melainkan menjadi dasar untuk
-          menata cipta, menjernihkan rasa, dan meluruskan karsa.
-        </p>
-        <p>Kawruh Sejati merupakan pemahaman yang mengarahkan manusia untuk mengenali kenyataan secara jernih, memahami kehidupan dengan benar, serta mewujudkan pemahaman tersebut dalam kehidupan nyata.</p>
-        <p>Kawruh Sejati tidak berhenti pada banyaknya pengetahuan yang dimiliki seseorang, tetapi berkaitan dengan bagaimana pengetahuan tersebut membentuk cara manusia memahami, merasakan, menentukan kehendak, dan menjalani kehidupan.</p>
-        <p>Dalam kerangka pemahaman Kawruh Sejati, kawruh tidak dipandang sekadar sebagai kumpulan informasi atau gagasan yang tersimpan dalam pikiran. Kawruh harus mempunyai dasar, dapat dipahami dengan kejernihan, diuji dalam kehidupan, dan memberikan perubahan nyata pada perilaku manusia.</p>
-        <p>
-          Setiap uraian dikembangkan untuk memahami kehidupan secara
-          mendalam dan mewujudkan pemahaman tersebut dalam sikap serta
-          tindakan sehari-hari.
+          Kawruh sejati bukan sekadar sesuatu yang diketahui,
+          melainkan pemahaman yang mampu membentuk cara manusia
+          berpikir, merasakan, berkehendak, dan menjalani kehidupan.
         </p>
       </div>
 
-      <a
-        class="tautan-blog"
-        href="https://kawruhsejatiblog.blogspot.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >Kunjungi Blog Kawruh Sejati ↗</a>
-    </section>
+      <h3>Pemahaman dan Perubahan Perilaku</h3>
 
-    <section id="daftar-isi" class="halaman">
-      <h2 class="judul-halaman">Daftar Isi</h2>
-      <ol id="isi-daftar" class="daftar-judul">
-        <li>Memuat daftar artikel...</li>
-      </ol>
+      <p>
+        Tujuan pemahaman bukan hanya memperbanyak pengetahuan,
+        tetapi juga memperbaiki kualitas kehidupan manusia.
+        Seseorang dapat memiliki banyak pengetahuan, tetapi
+        pengetahuan tersebut belum tentu tercermin dalam
+        sikap dan tindakannya.
+      </p>
 
-      <a
-        class="tautan-blog"
-        href="https://kawruhsejatiblog.blogspot.com/"
-        target="_blank"
-        rel="noopener noreferrer"
-      >Kunjungi Blog Kawruh Sejati ↗</a>
-    </section>
+      <p>
+        Karena itu, Kawruh Sejati menempatkan perubahan perilaku
+        sebagai salah satu ukuran penting dari keberhasilan
+        pemahaman. Apa yang diketahui hendaknya tercermin
+        dalam kejernihan berpikir, ketepatan merasakan,
+        kelurusan kehendak, serta keselarasan tindakan.
+      </p>
 
-    <section id="dokumentasi" class="halaman">
-      <h2 class="judul-halaman">Dokumentasi Artikel</h2>
-      <div id="isi-dokumentasi">
-        <p class="kosong">Memuat dokumentasi...</p>
+      <div class="prinsip">
+        <h3>Pokok Pemahaman Kawruh Sejati</h3>
+
+        <ul>
+          <li>Mengenali kenyataan kehidupan secara jernih.</li>
+          <li>Memahami jatining diri dan kehidupan.</li>
+          <li>Menata cipta agar tidak dikuasai kekeliruan pemahaman.</li>
+          <li>Menjernihkan rasa agar mampu menempatkan segala sesuatu secara tepat.</li>
+          <li>Meluruskan karsa agar kehendak selaras dengan kebenaran.</li>
+          <li>Mewujudkan pemahaman dalam perilaku dan tindakan nyata.</li>
+        </ul>
       </div>
+
+      <h3>Ruang Pengembangan Kawruh</h3>
+
+      <p>
+        Ruang pengembangan Kawruh Sejati mencakup pembahasan
+        mengenai kenyataan kehidupan, pemahaman diri,
+        kesadaran manusia, pengetahuan, kebijaksanaan,
+        serta berbagai persoalan yang mempengaruhi cara
+        manusia menjalani kehidupannya.
+      </p>
+
+      <p>
+        Berbagai tulisan dikembangkan untuk mengajak pembaca
+        tidak hanya menerima suatu gagasan, tetapi juga
+        memahami dasar pemikirannya, mempertimbangkan
+        kebenarannya, dan melihat penerapannya dalam
+        kehidupan sehari-hari.
+      </p>
+
+      <h3>Penutup</h3>
+
+      <p>
+        Setiap uraian dalam Kawruh Sejati dikembangkan untuk
+        memahami kehidupan secara mendalam dan mewujudkan
+        pemahaman tersebut dalam sikap serta tindakan
+        sehari-hari. Dengan demikian, kawruh tidak berhenti
+        sebagai sesuatu yang dipelajari, tetapi menjadi
+        bagian dari cara manusia menjalani kehidupan.
+      </p>
+
+    </article>
+
+    <!-- TAUTAN MENU ARTIKEL -->
+
+    <section class="menu-artikel">
+
+      <h3>Jelajahi Artikel Kawruh Sejati</h3>
+
+      <p>
+        Temukan berbagai tulisan dan pembahasan mengenai
+        kawruh, kasunyatan, pemahaman diri, serta laku kehidupan.
+      </p>
+
+      <a href="artikel.html" class="tautan-artikel">
+        Baca Seluruh Artikel →
+      </a>
+
     </section>
+
   </main>
 
-  <!-- Footer tetap memakai footer.js -->
+  <!-- FOOTER -->
+
   <div id="footer-container"></div>
 
-  <!-- Data dimuat sebelum navigasi dan footer -->
-  <script src="daftar-artikel.js"></script>
-  <script src="navigasi.js"></script>
+  <!-- FILE PENDUKUNG -->
+
   <script src="footer.js"></script>
 
   <script>
-    (function () {
-      "use strict";
+  (function() {
+    "use strict";
 
-      var artikel = Array.isArray(window.DAFTAR_ARTIKEL)
-        ? window.DAFTAR_ARTIKEL
-        : [];
+    /* Memuat navigasi.html */
 
-      var artikelPerHalaman = 3;
-      var halamanAktif = 1;
-
-      var beranda = document.getElementById("artikel-beranda");
-      var pagination = document.getElementById("pagination");
-      var tombolSebelumnya = document.getElementById("tombol-sebelumnya");
-      var tombolBerikutnya = document.getElementById("tombol-berikutnya");
-      var infoHalaman = document.getElementById("info-halaman");
-      var isiDaftar = document.getElementById("isi-daftar");
-      var isiDokumentasi = document.getElementById("isi-dokumentasi");
-
-      function buatTautan(judul, url) {
-        var tautan = document.createElement("a");
-        tautan.href = url || "#";
-        tautan.textContent = judul || "Artikel tanpa judul";
-        return tautan;
-      }
-
-      function tampilkanBeranda() {
-        beranda.replaceChildren();
-
-        if (artikel.length === 0) {
-          var kosong = document.createElement("p");
-          kosong.className = "kosong";
-          kosong.textContent = "Belum ada artikel yang tersedia.";
-          beranda.appendChild(kosong);
-          pagination.hidden = true;
-          return;
+    fetch("navigasi.html")
+      .then(function(response) {
+        if (!response.ok) {
+          throw new Error("Navigasi tidak ditemukan");
         }
-
-        var jumlahHalaman = Math.ceil(artikel.length / artikelPerHalaman);
-
-        if (halamanAktif > jumlahHalaman) {
-          halamanAktif = jumlahHalaman;
-        }
-
-        var mulai = (halamanAktif - 1) * artikelPerHalaman;
-        var artikelHalaman = artikel.slice(
-          mulai,
-          mulai + artikelPerHalaman
+        return response.text();
+      })
+      .then(function(html) {
+        var tempat = document.getElementById(
+          "navigasi-container"
         );
 
-        artikelHalaman.forEach(function (item) {
-          var kartu = document.createElement("article");
-          kartu.className = "kartu-artikel";
+        tempat.innerHTML = html;
 
-          if (item.gambar) {
-            var tautanGambar = document.createElement("a");
-            tautanGambar.href = item.url || "#";
-            tautanGambar.setAttribute("aria-label", item.judul || "Baca artikel");
-            tautanGambar.className = "tautan-gambar";
+        /* Menandai menu Beranda */
 
-            var gambar = document.createElement("img");
-            gambar.className = "gambar-artikel";
-            gambar.src = item.gambar;
-            gambar.alt = item.alt || item.judul || "Ilustrasi artikel";
-            gambar.loading = "lazy";
+        var tautan = tempat.querySelectorAll(
+          ".navigasi-utama a"
+        );
 
-            tautanGambar.appendChild(gambar);
-            kartu.appendChild(tautanGambar);
+        tautan.forEach(function(item) {
+          item.classList.remove("terpilih");
+
+          if (
+            item.getAttribute("data-halaman") === "beranda"
+          ) {
+            item.classList.add("terpilih");
           }
-
-          var isi = document.createElement("div");
-          isi.className = "isi-kartu";
-
-          var judul = document.createElement("h3");
-          judul.appendChild(buatTautan(item.judul, item.url));
-
-          var ringkasan = document.createElement("p");
-          ringkasan.textContent = item.ringkasan || "";
-
-          var baca = buatTautan("Baca selengkapnya →", item.url);
-          baca.className = "tautan-baca";
-
-          isi.append(judul, ringkasan, baca);
-          kartu.appendChild(isi);
-          beranda.appendChild(kartu);
         });
-
-        pagination.hidden = jumlahHalaman <= 1;
-        tombolSebelumnya.disabled = halamanAktif <= 1;
-        tombolBerikutnya.disabled = halamanAktif >= jumlahHalaman;
-        infoHalaman.textContent =
-          "Halaman " + halamanAktif + " dari " + jumlahHalaman;
-      }
-
-      function tampilkanDaftarIsi() {
-        isiDaftar.replaceChildren();
-
-        if (artikel.length === 0) {
-          var itemKosong = document.createElement("li");
-          itemKosong.textContent = "Belum ada artikel.";
-          isiDaftar.appendChild(itemKosong);
-          return;
-        }
-
-        artikel.forEach(function (item) {
-          var baris = document.createElement("li");
-          baris.appendChild(buatTautan(item.judul, item.url));
-          isiDaftar.appendChild(baris);
-        });
-      }
-
-      function tampilkanDokumentasi() {
-        isiDokumentasi.replaceChildren();
-
-        if (artikel.length === 0) {
-          var kosong = document.createElement("p");
-          kosong.className = "kosong";
-          kosong.textContent = "Belum ada dokumentasi artikel.";
-          isiDokumentasi.appendChild(kosong);
-          return;
-        }
-
-        artikel.forEach(function (item, indeks) {
-          var kartu = document.createElement("article");
-          kartu.className = "dokumentasi-item";
-
-          var judul = document.createElement("h3");
-          judul.appendChild(
-            buatTautan(
-              (indeks + 1) + ". " + (item.judul || "Artikel tanpa judul"),
-              item.url
-            )
-          );
-
-          var ringkasan = document.createElement("p");
-          ringkasan.textContent = item.ringkasan || "";
-
-          var baca = buatTautan("Buka artikel →", item.url);
-          baca.className = "tautan-baca";
-
-          kartu.append(judul, ringkasan, baca);
-          isiDokumentasi.appendChild(kartu);
-        });
-      }
-
-      tombolSebelumnya.addEventListener("click", function () {
-        if (halamanAktif > 1) {
-          halamanAktif--;
-          tampilkanBeranda();
-        }
+      })
+      .catch(function(error) {
+        console.error("Kesalahan navigasi:", error);
       });
 
-      tombolBerikutnya.addEventListener("click", function () {
-        var jumlahHalaman = Math.ceil(artikel.length / artikelPerHalaman);
-
-        if (halamanAktif < jumlahHalaman) {
-          halamanAktif++;
-          tampilkanBeranda();
-        }
-      });
-
-      function tampilkanHalamanDariHash() {
-        var bagian = window.location.hash.slice(1);
-        var halaman = document.querySelectorAll(".halaman");
-        var tujuan = bagian
-          ? document.getElementById(bagian)
-          : document.getElementById("beranda");
-
-        if (!tujuan || !tujuan.classList.contains("halaman")) {
-          tujuan = document.getElementById("beranda");
-        }
-
-        halaman.forEach(function (item) {
-          item.classList.toggle("aktif", item === tujuan);
-        });
-      }
-
-      tampilkanBeranda();
-      tampilkanDaftarIsi();
-      tampilkanDokumentasi();
-      tampilkanHalamanDariHash();
-
-      window.addEventListener("hashchange", tampilkanHalamanDariHash);
-    })();
+  })();
   </script>
+
 </body>
 </html>
