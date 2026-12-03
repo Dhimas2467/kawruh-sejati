@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#21170f">
+<meta name="description" content="Daftar isi artikel Kawruh Sejati.">
+<title>Daftar Isi - Kawruh Sejati</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #21170f;
+  color: #e8d7b5;
+  font-family: Georgia, serif;
+  line-height: 1.8;
+}
+
+.kepala {
+  text-align: center;
+  padding: 35px 15px 25px;
+  background: linear-gradient(#382819, #21170f);
+  border-bottom: 1px solid #9b7847;
+}
+
+.kepala h1 {
+  margin: 0;
+  color: #e0c48c;
+  letter-spacing: 3px;
+}
+
+.kepala p {
+  margin: 5px 0 0;
+  color: #c6ad80;
+}
+
+main {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 25px;
+  background: #302317;
+  border: 1px solid #80633d;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #e0c48c;
+  text-align: center;
+  margin-top: 0;
+  border-bottom: 1px solid #80633d;
+  padding-bottom: 15px;
+}
+
+#daftar-isi {
+  padding-left: 28px;
+}
+
+#daftar-isi li {
+  padding: 9px 5px;
+  border-bottom: 1px solid rgba(199,166,106,.2);
+}
+
+#daftar-isi a {
+  color: #e5c78e;
+  text-decoration: none;
+}
+
+#daftar-isi a:hover {
+  color: #fff0c9;
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  color: #bba47c;
+  border-top: 1px solid #80633d;
+}
+
+@media(max-width:600px) {
+  main {
+    margin: 20px 12px;
+    padding: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="kepala">
+  <h1>KAWRUH SEJATI</h1>
+  <p>Pemahaman dan Laku Kehidupan</p>
+</header>
+
+<div id="navigasi-container"></div>
+
+<main>
+  <h2>DAFTAR ISI ARTIKEL</h2>
+  <p>
+    Kumpulan tulisan Kawruh Sejati mengenai pemahaman diri,
+    kesadaran, kenyataan, dan laku kehidupan.
+  </p>
+
+  <ol id="daftar-isi">
+    <li>Memuat daftar artikel...</li>
+  </ol>
+</main>
+
+<footer>
+  <p>KAWRUH SEJATI</p>
+  <p>Pemahaman dan Laku Kehidupan</p>
+</footer>
+
+<script src="daftar-artikel.js"></script>
+<script src="footer.js"></script>
+
+<script>
+(function() {
+  const daftar = document.getElementById("daftar-isi");
+  const artikel = window.DAFTAR_ARTIKEL || [];
+
+  daftar.innerHTML = "";
+
+  artikel.forEach(function(item) {
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+
+    a.href = item.url;
+    a.textContent = item.judul;
+
+    li.appendChild(a);
+    daftar.appendChild(li);
+  });
+
+  fetch("navigasi.html")
+    .then(response => {
+      if (!response.ok) throw new Error("Navigasi tidak ditemukan");
+      return response.text();
+    })
+    .then(html => {
+      document.getElementById("navigasi-container").innerHTML = html;
+    })
+    .catch(error => console.error(error));
+})();
+</script>
+
+<script src="back-to-top.js"></script>
+
+</body>
+</html>
