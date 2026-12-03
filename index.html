@@ -75,7 +75,7 @@
     /* HEADER */
 
     .kepala {
-      padding: 42px 16px 32px;
+      padding: 35px 16px 30px;
       text-align: center;
       background: rgba(15,10,7,.72);
       border-bottom: 1px solid var(--garis);
@@ -90,8 +90,21 @@
       text-shadow: 0 2px 12px #000;
     }
 
+    .gambar-beranda {
+      display: block;
+      width: 100%;
+      max-width: 650px;
+      height: auto;
+      max-height: 360px;
+      object-fit: cover;
+      margin: 20px auto 14px;
+      border: 2px solid var(--emas);
+      border-radius: 7px;
+      box-shadow: 0 5px 18px rgba(0,0,0,.5);
+    }
+
     .kepala p {
-      margin: 10px 0 0;
+      margin: 8px 0 0;
       color: var(--teks-redup);
       font-size: 1rem;
       letter-spacing: .08em;
@@ -170,6 +183,10 @@
       background: rgba(0,0,0,.16);
     }
 
+    .prinsip h3 {
+      margin-top: 0;
+    }
+
     .prinsip ul {
       margin: 10px 0 0;
       padding-left: 23px;
@@ -230,7 +247,12 @@
       }
 
       .kepala {
-        padding: 30px 12px 23px;
+        padding: 28px 12px 23px;
+      }
+
+      .gambar-beranda {
+        max-height: 260px;
+        margin: 16px auto 12px;
       }
 
       main {
@@ -270,8 +292,18 @@
 
   <header class="kepala">
     <div class="wadah">
+
       <h1>KAWRUH SEJATI</h1>
+
+      <img
+        src="gambar-beranda.jpg"
+        alt="Gambar utama Kawruh Sejati"
+        class="gambar-beranda"
+        loading="eager"
+      >
+
       <p>Pemahaman dan Laku Kehidupan</p>
+
     </div>
   </header>
 
@@ -430,11 +462,11 @@
 
   <script src="footer.js"></script>
 
+  <!-- MEMUAT NAVIGASI -->
+
   <script>
   (function() {
     "use strict";
-
-    /* Memuat navigasi.html */
 
     fetch("navigasi.html")
       .then(function(response) {
@@ -449,8 +481,6 @@
         );
 
         tempat.innerHTML = html;
-
-        /* Menandai menu Beranda */
 
         var tautan = tempat.querySelectorAll(
           ".navigasi-utama a"
@@ -472,6 +502,10 @@
 
   })();
   </script>
-<script src="back-to-top.js"></script>
+
+  <!-- TOMBOL KEMBALI KE ATAS -->
+
+  <script src="back-to-top.js"></script>
+
 </body>
 </html>
